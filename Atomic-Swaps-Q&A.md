@@ -21,7 +21,7 @@ BCA has a full atomic swap compatibility with the following cryptocurrencies:
 
 Expected to be included in the list soon:
 
-- All ERC20 tokens*
+- All ERC20 tokens
 - Zcash
 
 Please see this compatibility chart for other cryptocurrencies: https://swapready.net/
@@ -54,7 +54,7 @@ Swaps are currently executed by conducting the following steps on both chains, b
 - Creating an HTLC contract (sending a contract tx)
 - Auditing an HTLC contract provided by the other party
 - Redeeming funds paid into the contract on the other chain
-- * Refunding the contract transaction if swap did not take place
+- Refunding the contract transaction if swap did not take place
 
 **Did your team utilize an existing HTLC framework, or build your own from the ground up?**
 
