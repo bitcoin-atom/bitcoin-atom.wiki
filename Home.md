@@ -1,7 +1,19 @@
-Welcome to the official Bitcoin Atom [BCA] wiki!
+# Welcome to the official Bitcoin Atom [BCA] wiki
 
 This wiki will be updated with BCA specs, docs and manuals.
 
 
-Technical Specification:
+### Technical Specification
 https://github.com/bitcoin-atom/bitcoin-atom/wiki/Technical-Specification
+
+### Atomic Swaps Q&A
+https://github.com/bitcoin-atom/bitcoin-atom/wiki/Atomic-Swaps-Q&A
+
+### Mining Instructions
+https://github.com/bitcoin-atom/bitcoin-atom/wiki/Mining-Instructions
+
+### Downloads
+
+Bitcoin Atom node for your OS (Windows, Mac, Linux): https://github.com/bitcoin-atom/bitcoin-atom/releases
+
+Bitcoin Atom source code: https://github.com/bitcoin-atom/bitcoin-atom
