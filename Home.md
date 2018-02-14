@@ -1,5 +1,9 @@
 # Welcome to the official Bitcoin Atom [BCA] wiki
 
+<p align="center">
+<img src="https://user-images.githubusercontent.com/34191200/35906968-0a422cb8-0c1f-11e8-85e4-7be0ccb6019d.png" />
+</p>
+
 This wiki will be updated with BCA specs, docs and manuals.
 
 
