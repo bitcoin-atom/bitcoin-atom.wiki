@@ -6,6 +6,8 @@
 
 This wiki will be updated with BCA specs, docs and manuals.
 
+### General
+https://github.com/bitcoin-atom/bitcoin-atom/wiki/General
 
 ### Technical Specification
 https://github.com/bitcoin-atom/bitcoin-atom/wiki/Technical-Specification
