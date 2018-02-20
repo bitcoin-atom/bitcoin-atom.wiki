@@ -34,19 +34,19 @@ Subsequent to mainnet launch, the BCA team will focus on atomic cross-chain trad
 
 # Specification
 
-Ticker Symbol: BCA
-Max Supply: 21 Million
-Distribution: Mining, Minting, Claiming
-PoW algorithm: SHA256
-PoW Block Interval: 10 Minutes
-PoS Block Interval: 10 Minutes
-Block size (actual): 1M (2-4M)
-Difficulty adjustment: EMA (from block 589,500)
-Avg tx confirmation time: 5 Minutes
-Atomic swaps: Yes
-Segwit: Yes
-Replay protection: Yes
-Unique address format: Yes
+* Ticker Symbol: BCA
+* Max Supply: 21 Million
+* Distribution: Mining, Minting, Claiming
+* PoW algorithm: SHA256
+* PoW Block Interval: 10 Minutes
+* PoS Block Interval: 10 Minutes
+* Block size (actual): 1M (2-4M)
+* Difficulty adjustment: EMA (from block 589,500)
+* Avg tx confirmation time: 5 Minutes
+* Atomic swaps: Yes
+* Segwit: Yes
+* Replay protection: Yes
+* Unique address format: Yes
 
 # Downloads
 
@@ -64,8 +64,8 @@ https://github.com/bitcoin-atom/bitcoin-atom
 * [medium.com/@bitcoinatom](https://medium.com/@bitcoinatom)
 * [reddit.com/user/BitcoinAtom](https://reddit.com/user/BitcoinAtom)
 * [github.com/bitcoin-atom](https://github.com/bitcoin-atom)
-* bitcoin-atom.slack.com
-* en.wikipedia.org/wiki/Bitcoin_Atom
+* [bitcoin-atom.slack.com](https://bitcoin-atom.slack.com)
+* [en.wikipedia.org/wiki/Bitcoin_Atom](https://en.wikipedia.org/wiki/Bitcoin_Atom)
 
 # Exchanges
 * OKEx
@@ -109,10 +109,10 @@ BCA has a full atomic swap compatibility with the following cryptocurrencies:
 
 Expected to be included in the list soon:
 
-All ERC20 tokens*
-Zcash
+* All ERC20 tokens*
+* Zcash
 
-*This is significant. There are currently over 37,000 ERC20 tokens. A list is available here, starting with the ERC20 tokens having the largest market caps, and which are therefore the most well known.
+*This is significant. There are currently over 37,000 ERC20 tokens. A list is available [here](https://coinmarketcap.com/tokens/views/all/), starting with the ERC20 tokens having the largest market caps, and which are therefore the most well known.
 
 Please see this compatibility chart for other cryptocurrencies: https://swapready.net
 
@@ -138,10 +138,10 @@ The availability of desktop and Web GUI clients means that you will be able to c
 
 Swaps are currently executed by conducting the following steps on both chains, by using command line tools with low-level scripting under the hood:
 
-Generating a new address for the swap
-Creating an HTLC contract (sending a contract tx)
-Auditing an HTLC contract provided by the other party
-Redeeming funds paid into the contract on the other chain
+* Generating a new address for the swap
+* Creating an HTLC contract (sending a contract tx)
+* Auditing an HTLC contract provided by the other party
+* Redeeming funds paid into the contract on the other chain
 * Refunding the contract transaction if swap did not take place
 
 **Did your team utilize an existing HTLC framework, or build your own from the ground up?**
